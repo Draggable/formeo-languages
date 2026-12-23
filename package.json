@@ -142,5 +142,10 @@
       "version": ">=22.14.0",
       "onFail": "warn"
     }
+  },
+  "overrides": {
+    "vite-plugin-html": {
+      "node-html-parser": "^9.0.22"
+    }
   }
 }
